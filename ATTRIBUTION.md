@@ -7,6 +7,8 @@
 | `scripts/` 与 `tests/` 中的原创 Python、`requirements.txt`、版本控制配置、原创尺度模型 `examples/scale-fixture.obj` | 项目景观出图、步行测量、端口放样、图像识别调用和公版验证代码，以及本库构造的量具模型 | [Apache-2.0](LICENSE) |
 | `SKILL.md`、README、`references/` 文档、原创示例 JSON/GeoJSON/CSV/JSONL 与 PNG、来源指纹表 | 项目编写的工作方法、独立合成的树庭及其图纸、原创渲染与测量记录；模型观察保留原始结果并注明来源和局限 | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 
+后续收入的原创演示视频同样使用 CC BY 4.0。本版发布五张原创图像。再分发时请列出作者、仓库链接、许可链接，并标明所作修改。
+
 公开实现保留从单一设计生成平立剖、材质选型和 Blender 场景的主体代码，并提供实际的环路/树庭、相邻铺面/人尺及整半砖检查。公版出图使用独立 `delivery.json`，字体可由用户指定。参考项目的照片、数据库、训练权重、原会话及现场图纸不参与分发。示例采用独立坐标和参数，可以离线运行。
 
 本版使用 2026-12-09 核过的安装源。主技能的 `paving-clearance` 和 `paving-material` 子命令在公开入口沿用同一输入格式；后者默认连接本库的离线材质合同。源版次、公开脚本的 SHA-256 与移植差异均可查询。[冻结文件清单](references/source-lock.json)

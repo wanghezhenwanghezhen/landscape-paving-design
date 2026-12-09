@@ -1,3 +1,2 @@
-* text=auto eol=lf
+* -text
 *.png binary
-contracts/paving/** -text

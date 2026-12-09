@@ -1,0 +1,648 @@
+{
+  "site": "two-gate-court",
+  "title": "双门树庭 · 铺装放样",
+  "unit": "m",
+  "zones": [
+    {
+      "id": "field",
+      "role": "main",
+      "finish": "stone",
+      "polygon": [
+        [
+          1.4,
+          4.6
+        ],
+        [
+          1.4,
+          7.5
+        ],
+        [
+          10.6,
+          7.5
+        ],
+        [
+          10.6,
+          4.6
+        ],
+        [
+          12.0,
+          4.6
+        ],
+        [
+          12.0,
+          3.4
+        ],
+        [
+          10.6,
+          3.4
+        ],
+        [
+          10.6,
+          0.5
+        ],
+        [
+          1.4,
+          0.5
+        ],
+        [
+          1.4,
+          3.4
+        ],
+        [
+          0.0,
+          3.4
+        ],
+        [
+          0.0,
+          4.6
+        ]
+      ],
+      "holes": [
+        [
+          [
+            6.6,
+            6.3
+          ],
+          [
+            6.6,
+            6.0
+          ],
+          [
+            5.4,
+            6.0
+          ],
+          [
+            5.4,
+            6.3
+          ],
+          [
+            2.6,
+            6.3
+          ],
+          [
+            2.6,
+            1.7
+          ],
+          [
+            9.4,
+            1.7
+          ],
+          [
+            9.4,
+            6.3
+          ]
+        ]
+      ],
+      "z": 0
+    },
+    {
+      "id": "deck",
+      "role": "activity",
+      "finish": "wood",
+      "polygon": [
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "holes": [
+        [
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "z": 0
+    },
+    {
+      "id": "soil",
+      "role": "planting",
+      "finish": "plant",
+      "polygon": [
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "holes": [],
+      "z": 0
+    },
+    {
+      "id": "lawn-1",
+      "role": "planting",
+      "finish": "plant",
+      "polygon": [
+        [
+          6.6,
+          6.3
+        ],
+        [
+          9.4,
+          6.3
+        ],
+        [
+          9.4,
+          1.7
+        ],
+        [
+          2.6,
+          1.7
+        ],
+        [
+          2.6,
+          6.3
+        ],
+        [
+          5.4,
+          6.3
+        ],
+        [
+          5.4,
+          6.0
+        ],
+        [
+          3.0,
+          6.0
+        ],
+        [
+          3.0,
+          2.0
+        ],
+        [
+          9.0,
+          2.0
+        ],
+        [
+          9.0,
+          6.0
+        ],
+        [
+          6.6,
+          6.0
+        ]
+      ],
+      "holes": [],
+      "z": 0
+    },
+    {
+      "id": "lawn-2",
+      "role": "planting",
+      "finish": "plant",
+      "polygon": [
+        [
+          12.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4
+        ],
+        [
+          1.4,
+          3.4
+        ],
+        [
+          1.4,
+          0.5
+        ],
+        [
+          10.6,
+          0.5
+        ],
+        [
+          10.6,
+          3.4
+        ],
+        [
+          12.0,
+          3.4
+        ]
+      ],
+      "holes": [],
+      "z": 0
+    },
+    {
+      "id": "lawn-3",
+      "role": "planting",
+      "finish": "plant",
+      "polygon": [
+        [
+          0.0,
+          8.0
+        ],
+        [
+          12.0,
+          8.0
+        ],
+        [
+          12.0,
+          4.6
+        ],
+        [
+          10.6,
+          4.6
+        ],
+        [
+          10.6,
+          7.5
+        ],
+        [
+          1.4,
+          7.5
+        ],
+        [
+          1.4,
+          4.6
+        ],
+        [
+          0.0,
+          4.6
+        ]
+      ],
+      "holes": [],
+      "z": 0
+    }
+  ],
+  "objects": [
+    {
+      "id": "tree",
+      "kind": "tree",
+      "xy": [
+        6,
+        4
+      ],
+      "size": [
+        2.55,
+        2.55,
+        3.6
+      ],
+      "selection": "canopy",
+      "z": 0,
+      "rotation": 0
+    },
+    {
+      "id": "seat-w",
+      "kind": "bench",
+      "xy": [
+        4.4,
+        4
+      ],
+      "size": [
+        1.5,
+        0.5,
+        0.48
+      ],
+      "selection": "bench",
+      "z": 0,
+      "rotation": 90
+    },
+    {
+      "id": "seat-e",
+      "kind": "bench",
+      "xy": [
+        7.6,
+        4
+      ],
+      "size": [
+        1.5,
+        0.5,
+        0.48
+      ],
+      "selection": "bench",
+      "z": 0,
+      "rotation": 90
+    }
+  ],
+  "finishes": {
+    "stone": {
+      "name": "浅灰整板",
+      "color": "#b2ab9a",
+      "pattern": "running",
+      "module": [
+        0.6,
+        0.3
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "angle": 0,
+      "roughness": 0.76,
+      "edge": "边界两侧按接缝预留",
+      "finish": "程序化示意表面",
+      "reason": "使两端铺向连续",
+      "source": "本库原创示例设计值"
+    },
+    "wood": {
+      "name": "树庭板面",
+      "color": "#a58262",
+      "pattern": "running",
+      "module": [
+        1.2,
+        0.15
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "angle": 90,
+      "roughness": 0.74,
+      "edge": "沿树池内沿停止",
+      "finish": "程序化示意表面",
+      "reason": "承托坐凳及脚前",
+      "source": "本库原创示例设计值"
+    },
+    "plant": {
+      "name": "保留根区",
+      "color": "#708454",
+      "pattern": "grass",
+      "module": [
+        0.45,
+        0.45
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "angle": 0,
+      "roughness": 0.9,
+      "edge": "与平台共边",
+      "finish": "程序化示意表面",
+      "reason": "保留树床",
+      "source": "本库原创示例设计值"
+    }
+  },
+  "selections": {
+    "canopy": {
+      "name": "示意乔木",
+      "color": "#668459",
+      "material": "程序冠形",
+      "reason": "标注树床位置",
+      "source": "本库原创示例几何"
+    },
+    "bench": {
+      "name": "独立双凳",
+      "color": "#86694e",
+      "material": "木质座面",
+      "reason": "坐面与脚前占地均保留",
+      "source": "本库原创示例几何"
+    }
+  },
+  "paths": [
+    {
+      "id": "loop",
+      "name": "绕树环路",
+      "points": [
+        [
+          2,
+          1.1
+        ],
+        [
+          10,
+          1.1
+        ],
+        [
+          10,
+          6.9
+        ],
+        [
+          2,
+          6.9
+        ],
+        [
+          2,
+          1.1
+        ]
+      ],
+      "width": 1.2
+    },
+    {
+      "id": "west",
+      "name": "西入口",
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "width": 1.2
+    },
+    {
+      "id": "east",
+      "name": "东入口",
+      "points": [
+        [
+          12,
+          4
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "width": 1.2
+    },
+    {
+      "id": "court-entry",
+      "name": "平台北入口",
+      "points": [
+        [
+          6,
+          6.9
+        ],
+        [
+          6,
+          5.2
+        ]
+      ],
+      "width": 1.2
+    }
+  ],
+  "elevation": [
+    [
+      0,
+      0
+    ],
+    [
+      12,
+      0
+    ]
+  ],
+  "section": [
+    [
+      0,
+      4
+    ],
+    [
+      12,
+      4
+    ]
+  ],
+  "paving_plan": {
+    "title": "整板通路与树庭平台",
+    "bounds": [
+      -0.5,
+      -0.5,
+      12.5,
+      8.5
+    ],
+    "details": [
+      {
+        "title": "西侧座面与树池接口",
+        "bounds": [
+          3,
+          2,
+          7,
+          5
+        ]
+      },
+      {
+        "title": "东侧接入",
+        "bounds": [
+          8,
+          2.5,
+          12,
+          5.5
+        ]
+      }
+    ]
+  },
+  "paving_context": {
+    "scale": {
+      "m_per_unit": 1,
+      "fine_grid_side_units": 1,
+      "expected_side_m": 1,
+      "source": "scale-fixture.obj: metre, Z up, ground and two grid marks",
+      "people_z": {
+        "adult": [
+          0,
+          1.74
+        ]
+      },
+      "portals": {
+        "west": {
+          "clear_z": [
+            0,
+            2.24
+          ],
+          "person_id": "adult",
+          "kind": "clear_opening",
+          "source": "scale-fixture.obj: finished ground top to lintel underside"
+        }
+      }
+    },
+    "finishes": {
+      "neighbors": [
+        {
+          "id": "west-east",
+          "same_light_source": "two neutral design swatches, same lighting",
+          "Lstar": [
+            62,
+            65
+          ],
+          "project_delta_L_limit": 5
+        }
+      ],
+      "marks": [
+        {
+          "id": "threshold",
+          "role": "accent",
+          "function": "mark paired entry thresholds",
+          "object_source": "two authored gates",
+          "anchor_ids": [
+            "west",
+            "east"
+          ],
+          "equivalent_nodes": [
+            "west",
+            "east"
+          ]
+        }
+      ]
+    }
+  },
+  "route_profile": "route.json",
+  "cameras": {
+    "overview": {
+      "eye": [
+        13,
+        -12,
+        15
+      ],
+      "target": [
+        6,
+        4,
+        0
+      ]
+    },
+    "eye": {
+      "eye": [
+        1.9,
+        1.1,
+        1.58
+      ],
+      "target": [
+        6.1,
+        4,
+        1.2
+      ]
+    }
+  },
+  "camera_targets": {
+    "overview": [
+      "deck",
+      "tree",
+      "seat-w",
+      "seat-e"
+    ],
+    "eye": [
+      "tree",
+      "seat-w"
+    ]
+  }
+}

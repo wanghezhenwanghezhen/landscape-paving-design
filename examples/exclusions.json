@@ -1,0 +1,16 @@
+{
+  "schema": "paving-exclusions/1",
+  "units": "design_m",
+  "frame": "patch.json local XY, same origin, axes and finished level",
+  "comparison_tolerance_mm": 0.001,
+  "exclusions": [
+    {
+      "id": "planting-east",
+      "required_gap_mm": 2,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[3.6,0],[4,0],[4,1.2],[3.6,1.2],[3.6,0]]]
+      }
+    }
+  ]
+}

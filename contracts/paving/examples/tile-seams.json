@@ -1,0 +1,33 @@
+{
+  "units": "m",
+  "source": "Original synthetic teaching fixture with affine UVs",
+  "joints": [
+    {
+      "id": "field-to-border",
+      "design_axis_m": [[0, 0], [0, 0.3]],
+      "a_net_edge_m": [[-0.002, 0], [-0.002, 0.3]],
+      "b_net_edge_m": [[0.0015, 0], [0.0015, 0.3]],
+      "setbacks_mm": [2, 1.5],
+      "tolerance_mm": 0.05,
+      "stations": [0.2, 0.5, 0.8],
+      "motif": {"mode": "designed-transition", "reason": "Field stone terminates against a floral inset."}
+    },
+    {
+      "id": "flower-to-flower",
+      "design_axis_m": [[0.3, 0], [0.3, 0.3]],
+      "a_net_edge_m": [[0.2985, 0], [0.2985, 0.3]],
+      "b_net_edge_m": [[0.3015, 0], [0.3015, 0.3]],
+      "setbacks_mm": [1.5, 1.5],
+      "tolerance_mm": 0.05,
+      "stations": [0.2, 0.5, 0.8],
+      "motif": {
+        "mode": "continuous",
+        "common_pattern": "synthetic quarter-flower normalized to a common repeat",
+        "a_world_to_uv": [[1.666666667, 0, 0], [0, 1.666666667, 0]],
+        "b_world_to_uv": [[1.666666667, 0, -1], [0, 1.666666667, 0]],
+        "phase_tol_cycles": 0.001,
+        "basis_tol_cycles_per_m": 0.0001
+      }
+    }
+  ]
+}

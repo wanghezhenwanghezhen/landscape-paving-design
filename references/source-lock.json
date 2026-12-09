@@ -1,0 +1,103 @@
+{
+  "main_skill": "landscape-layout-learning",
+  "public_skill": "landscape-paving-design",
+  "companion_skill": "multi-paradigm-modular-modeling",
+  "installation_source_sha256": {
+    "landscape-layout-learning/SKILL.md": "73b74b4d11e5c95880d1d376e452550f81eff97ff1b283099794ee001e74b8ff",
+    "landscape-layout-learning/references/paving-design.md": "66f32c2df55a7d1df7faeff13e38a70cfc0aac264a9ec1e493dcb89216ccdf7b",
+    "landscape-layout-learning/references/site-route-profile.md": "55a8ffc00786d2149da3d74b2dfeb7668c4ff9cf24fd24e30e44c0b5baff0c8f",
+    "landscape-layout-learning/references/modular-paving-kit.md": "38f4f47f30c0aa52ca241b60ebd3b98b2f3dfd26deed0835d1466b02e95f52e7",
+    "landscape-layout-learning/references/paving-material-provider.json": "d853a07bd0e625d27946f8cc7455569185ce399494d63743b3fc415f85332327",
+    "landscape-layout-learning/scripts/route_profile.py": "1704c3b6c811a08993fde263a72446d2c4ba0af5d70b6d3aeed86c82b33bdc3a",
+    "landscape-layout-learning/scripts/design_delivery.py": "630ca074585acfa0313693df7a6e98369132e546e6e498aa7b1eaeb8b1a61b59",
+    "landscape-layout-learning/scripts/paver_cuts.py": "eb8f6e46fe0023947be24bcb808f868adc148e0a85d236804ff9106d1dadce5b",
+    "landscape-layout-learning/scripts/paving_context.py": "3b0b221000524e63661e1c94f0a8bb37df4b8390fd488619cf2dceed8d93846f",
+    "landscape-layout-learning/scripts/motif_edges.py": "b9164a97fb04324d8e8675dabdaa563a0a0020424e98ee901a191415e853be4e",
+    "landscape-layout-learning/scripts/paving_material.py": "24a0d669707dea43d28a36ad65c5e8e64308fd18b2b1308d49814e07f828137a",
+    "landscape-layout-learning/scripts/paving_clearance.py": "67df4e9446d0fc898bd7494a85c81409f2476006393ea618cbf4300f79eeffbb",
+    "multi-paradigm-modular-modeling/SKILL.md": "4e97aa5224b4107dfc45ecf184a3546b9d6096e00ec495c1d6ebf0d4eee1e157",
+    "multi-paradigm-modular-modeling/references/site-first-paving.md": "78b49fdf62196a6039df20cd1f3e0a308a2024e60daf7448bd5dbb0df8f34a78",
+    "multi-paradigm-modular-modeling/scripts/pave_patch.py": "a9c52f95f3c125e9022fee592d25db95db4c0ec0e8bb2a251c3fe4592e9c8a02"
+  },
+  "scripts": {
+    "paver_cuts.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "eb8f6e46fe0023947be24bcb808f868adc148e0a85d236804ff9106d1dadce5b",
+      "shipped_sha256": "eb8f6e46fe0023947be24bcb808f868adc148e0a85d236804ff9106d1dadce5b"
+    },
+    "paving_context.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "3b0b221000524e63661e1c94f0a8bb37df4b8390fd488619cf2dceed8d93846f",
+      "shipped_sha256": "3b0b221000524e63661e1c94f0a8bb37df4b8390fd488619cf2dceed8d93846f"
+    },
+    "route_profile.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "1704c3b6c811a08993fde263a72446d2c4ba0af5d70b6d3aeed86c82b33bdc3a",
+      "shipped_sha256": "a04fe10f5570f9e9624174634048c045af766fc6706f23f3b6490a459ea2dbda"
+    },
+    "motif_edges.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "b9164a97fb04324d8e8675dabdaa563a0a0020424e98ee901a191415e853be4e",
+      "shipped_sha256": "b9164a97fb04324d8e8675dabdaa563a0a0020424e98ee901a191415e853be4e"
+    },
+    "design_delivery.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "630ca074585acfa0313693df7a6e98369132e546e6e498aa7b1eaeb8b1a61b59",
+      "shipped_sha256": "1c02542d78e0a4765870ef9b86fbc1788b783504a109767d8b38e38f155315e2"
+    },
+    "observe_batch.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "3a36b37a01a3dc36ccb68973375c8449e549bc4528a2d8ce4f9f8b0bdd215bfa",
+      "shipped_sha256": "deed7ecbf210fdff0139495506369ae1b9754b0deaa3b42c8c7512c046593bdf"
+    },
+    "paving_clearance.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "67df4e9446d0fc898bd7494a85c81409f2476006393ea618cbf4300f79eeffbb",
+      "shipped_sha256": "67df4e9446d0fc898bd7494a85c81409f2476006393ea618cbf4300f79eeffbb"
+    },
+    "paving_material.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "24a0d669707dea43d28a36ad65c5e8e64308fd18b2b1308d49814e07f828137a",
+      "shipped_sha256": "33bad8ae3dea867b9bea4553909b2fe5a8234ccd4cb056123fea458539cce917"
+    },
+    "design_line_mesh.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "4c8b1f4d51afdc20811caaee1100ea4524828301a9644dae384f43a14948a9d1",
+      "shipped_sha256": "10f752799eaf36a39b944ef4b816bb6e531d9f27f00529c59f7c3cdb13bb393c"
+    },
+    "design_render.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "dd4de9f72bda8537b17f6516304e2af6b12fd9f8620fe93f6911365a93a92474",
+      "shipped_sha256": "213913cf403bddfd0fc7ae30369e63bb1ca998a8c036afd0683da25f15c8fca8"
+    },
+    "design_sheets.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "66030e0e7face24c3f99784a43bf9aac42ff56cfab5be20229dc5edf35751440",
+      "shipped_sha256": "228c649c2db703c64b4d34147bfc59ecbd1fc8d14abedeab0934cc8ee26b7904"
+    },
+    "paving_sheet.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "16a888f669152ae0fb37e79c1c379b2ef7beb5ac9eb2d2c76509f1f3539f633a",
+      "shipped_sha256": "a67bf1021f2c6e98615c012cf22a614e4d32467ea0d369bb4e4b7c5b9e83e868"
+    },
+    "scene_forms.py": {
+      "source_skill": "landscape-layout-learning",
+      "source_sha256": "4e02b1f04719326948d1169a40cf71f2f5b4e1cc06758562dd98f2d152b0b358",
+      "shipped_sha256": "a92a10894a2e0156c82334f278180800e548f6d20df0810d963057ea23287ddb"
+    },
+    "pave_patch.py": {
+      "source_skill": "multi-paradigm-modular-modeling",
+      "source_sha256": "a9c52f95f3c125e9022fee592d25db95db4c0ec0e8bb2a251c3fe4592e9c8a02",
+      "shipped_sha256": "a9c52f95f3c125e9022fee592d25db95db4c0ec0e8bb2a251c3fe4592e9c8a02"
+    }
+  },
+  "public_adaptations": [
+    "UTF-8 LF text",
+    "standalone delivery.json",
+    "system-font lookup",
+    "Blender imports without local bytecode caches",
+    "bundled verified public material provider",
+    "pave-patch net polygons read by the source clearance checker",
+    "original independent public fixtures"
+  ]
+}

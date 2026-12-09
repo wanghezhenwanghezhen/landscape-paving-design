@@ -1,0 +1,110 @@
+{
+  "site": "two-gate-court",
+  "geometric_sha256": "d95f8c5dca0e0c230619831b2d22b73d8b674314fb7045c7d0701a9c1ac5a29a",
+  "input_sha256": "07aa91e87edd7b22c86a174269ca331a118008107581d4d1236a9ca2025ba159",
+  "engine": "Blender 5.2.1 LTS",
+  "visibility": {
+    "overview": {
+      "field": 64709,
+      "deck": 30230,
+      "soil": 6727,
+      "lawn-1": 12228,
+      "lawn-2": 34420,
+      "lawn-3": 18897,
+      "tree": 14607,
+      "seat-w": 1739,
+      "seat-e": 1860
+    },
+    "eye": {
+      "field": 74247,
+      "deck": 170460,
+      "soil": 27335,
+      "lawn-1": 27644,
+      "lawn-2": 6014,
+      "lawn-3": 11178,
+      "tree": 148194,
+      "seat-w": 30414,
+      "seat-e": 8753
+    }
+  },
+  "review": {
+    "status": "target_pixels_present",
+    "findings": [],
+    "threshold_pixels": 16
+  },
+  "paving_context": {
+    "scale": {
+      "fine_grid_side_m": 1,
+      "cell_area_m2": 1,
+      "people_m": {
+        "adult": 1.74
+      },
+      "portals": {
+        "west": {
+          "height_m": 2.24,
+          "person_m": 1.74,
+          "spare_m": 0.5000000000000002,
+          "evidence_kind": "clear_opening"
+        }
+      }
+    },
+    "neighbor_pairs": {
+      "west-east": {
+        "difference_Lstar": 3,
+        "project_limit": 5
+      }
+    },
+    "findings": [],
+    "scope": "Supplied measurements and authored roles; verify the source frame and geometry.",
+    "script_sha256": "3b0b221000524e63661e1c94f0a8bb37df4b8390fd488619cf2dceed8d93846f"
+  },
+  "route_profile": {
+    "required_loops": [
+      {
+        "id": "tree-circuit",
+        "status": "supported",
+        "issues": [],
+        "length": 27.6,
+        "enclosed_area": 46.400000000000006,
+        "outside_targets": [],
+        "failed_links": []
+      }
+    ],
+    "tree_courts": [
+      {
+        "id": "seats-and-root",
+        "status": "supported",
+        "issues": [],
+        "outside_same_component": {
+          "west-seat": 0.0,
+          "west-feet": 0.0,
+          "east-seat": 0.0,
+          "east-feet": 0.0
+        },
+        "rim_shared_lengths": {
+          "root": 8.0
+        }
+      }
+    ],
+    "route_status": {
+      "loop": "supported",
+      "west": "supported",
+      "east": "supported",
+      "court-entry": "supported"
+    },
+    "input_sha256": "3fee4360b321ba0ed02f6a5444578a1505631bc9b5ccb8547d94bda2e0bb5c1e",
+    "findings": [],
+    "space_plan": {
+      "unit": "m",
+      "outside_domain_area": 0.0,
+      "clearance_conflicts": {},
+      "remaining_area": 52.70000000000001,
+      "status": "reserved"
+    }
+  },
+  "published_png_sha256": {
+    "court-eye.png": "f84b234c153844c79b6758cfa4b992fef73aac076447c52c91bf55862094580c",
+    "court-overview.png": "351b889dd85f07de8aec129dbd86b722a7a5786f7f939d5c613e21f017fc255e",
+    "court-setout.png": "249172d2395ebe8ef1f60fd366ec436f0d35d13aa3d1a32550a2d4370b771a5b"
+  }
+}

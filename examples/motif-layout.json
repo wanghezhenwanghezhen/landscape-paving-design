@@ -1,0 +1,52 @@
+{
+  "max_delta_rgb8": 0,
+  "textures": {
+    "quarter": {
+      "path": "motif-unit.png",
+      "allowed_ccw": [
+        0,
+        90,
+        180,
+        270
+      ]
+    }
+  },
+  "tiles": [
+    {
+      "id": "corner-0-0",
+      "col_row": [
+        0,
+        0
+      ],
+      "texture": "quarter",
+      "ccw_deg": 0
+    },
+    {
+      "id": "corner-1-0",
+      "col_row": [
+        1,
+        0
+      ],
+      "texture": "quarter",
+      "ccw_deg": 270
+    },
+    {
+      "id": "corner-0-1",
+      "col_row": [
+        0,
+        1
+      ],
+      "texture": "quarter",
+      "ccw_deg": 90
+    },
+    {
+      "id": "corner-1-1",
+      "col_row": [
+        1,
+        1
+      ],
+      "texture": "quarter",
+      "ccw_deg": 180
+    }
+  ]
+}

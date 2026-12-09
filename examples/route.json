@@ -1,0 +1,710 @@
+{
+  "site": "two-gate-court",
+  "unit": "m",
+  "area_tolerance": 1e-08,
+  "source": "Original metric design example; flat finished surface. Area tolerance in square metres accounts for coordinate rounding.",
+  "surfaces": [
+    {
+      "id": "field",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.4,
+              4.6
+            ],
+            [
+              1.4,
+              7.5
+            ],
+            [
+              10.6,
+              7.5
+            ],
+            [
+              10.6,
+              4.6
+            ],
+            [
+              12.0,
+              4.6
+            ],
+            [
+              12.0,
+              3.4
+            ],
+            [
+              10.6,
+              3.4
+            ],
+            [
+              10.6,
+              0.5
+            ],
+            [
+              1.4,
+              0.5
+            ],
+            [
+              1.4,
+              3.4
+            ],
+            [
+              0.0,
+              3.4
+            ],
+            [
+              0.0,
+              4.6
+            ],
+            [
+              1.4,
+              4.6
+            ]
+          ],
+          [
+            [
+              6.6,
+              6.3
+            ],
+            [
+              6.6,
+              6.0
+            ],
+            [
+              5.4,
+              6.0
+            ],
+            [
+              5.4,
+              6.3
+            ],
+            [
+              2.6,
+              6.3
+            ],
+            [
+              2.6,
+              1.7
+            ],
+            [
+              9.4,
+              1.7
+            ],
+            [
+              9.4,
+              6.3
+            ],
+            [
+              6.6,
+              6.3
+            ]
+          ]
+        ]
+      },
+      "z": 0,
+      "walkable": true
+    },
+    {
+      "id": "deck",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              5,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ]
+      },
+      "z": 0,
+      "walkable": true
+    },
+    {
+      "id": "soil",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ]
+      },
+      "z": 0,
+      "walkable": false
+    },
+    {
+      "id": "lawn-1",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.6,
+              6.3
+            ],
+            [
+              9.4,
+              6.3
+            ],
+            [
+              9.4,
+              1.7
+            ],
+            [
+              2.6,
+              1.7
+            ],
+            [
+              2.6,
+              6.3
+            ],
+            [
+              5.4,
+              6.3
+            ],
+            [
+              5.4,
+              6.0
+            ],
+            [
+              3.0,
+              6.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              9.0,
+              2.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              6.6,
+              6.0
+            ],
+            [
+              6.6,
+              6.3
+            ]
+          ]
+        ]
+      },
+      "z": 0,
+      "walkable": false
+    },
+    {
+      "id": "lawn-2",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              3.4
+            ],
+            [
+              1.4,
+              3.4
+            ],
+            [
+              1.4,
+              0.5
+            ],
+            [
+              10.6,
+              0.5
+            ],
+            [
+              10.6,
+              3.4
+            ],
+            [
+              12.0,
+              3.4
+            ],
+            [
+              12.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "z": 0,
+      "walkable": false
+    },
+    {
+      "id": "lawn-3",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.0,
+              8.0
+            ],
+            [
+              12.0,
+              8.0
+            ],
+            [
+              12.0,
+              4.6
+            ],
+            [
+              10.6,
+              4.6
+            ],
+            [
+              10.6,
+              7.5
+            ],
+            [
+              1.4,
+              7.5
+            ],
+            [
+              1.4,
+              4.6
+            ],
+            [
+              0.0,
+              4.6
+            ],
+            [
+              0.0,
+              8.0
+            ]
+          ]
+        ]
+      },
+      "z": 0,
+      "walkable": false
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "root",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ]
+      },
+      "base_z": 0,
+      "top_z": 0.12,
+      "blocks_walk": true
+    },
+    {
+      "id": "bench-west",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.15,
+              3.25
+            ],
+            [
+              4.65,
+              3.25
+            ],
+            [
+              4.65,
+              4.75
+            ],
+            [
+              4.15,
+              4.75
+            ],
+            [
+              4.15,
+              3.25
+            ]
+          ]
+        ]
+      },
+      "base_z": 0,
+      "top_z": 0.48,
+      "blocks_walk": true
+    },
+    {
+      "id": "bench-east",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.35,
+              3.25
+            ],
+            [
+              7.85,
+              3.25
+            ],
+            [
+              7.85,
+              4.75
+            ],
+            [
+              7.35,
+              4.75
+            ],
+            [
+              7.35,
+              3.25
+            ]
+          ]
+        ]
+      },
+      "base_z": 0,
+      "top_z": 0.48,
+      "blocks_walk": true
+    }
+  ],
+  "space_plan": {
+    "domain_ids": [
+      "field",
+      "deck",
+      "soil",
+      "lawn-1",
+      "lawn-2",
+      "lawn-3"
+    ],
+    "route_ids": [
+      "loop",
+      "west",
+      "east",
+      "court-entry"
+    ],
+    "exclude_ids": [
+      "root",
+      "bench-west",
+      "bench-east"
+    ]
+  },
+  "routes": [
+    {
+      "id": "loop",
+      "points": [
+        [
+          2,
+          1.1
+        ],
+        [
+          10,
+          1.1
+        ],
+        [
+          10,
+          6.9
+        ],
+        [
+          2,
+          6.9
+        ],
+        [
+          2,
+          1.1
+        ]
+      ],
+      "width": 1.2
+    },
+    {
+      "id": "west",
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "width": 1.2
+    },
+    {
+      "id": "east",
+      "points": [
+        [
+          12,
+          4
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "width": 1.2
+    },
+    {
+      "id": "court-entry",
+      "points": [
+        [
+          6,
+          6.9
+        ],
+        [
+          6,
+          5.2
+        ]
+      ],
+      "width": 1.2
+    }
+  ],
+  "required_loops": [
+    {
+      "id": "tree-circuit",
+      "route_id": "loop",
+      "enclose_ids": [
+        "root"
+      ],
+      "connector_ids": [
+        "west",
+        "east",
+        "court-entry"
+      ],
+      "connector_targets": {
+        "west": [
+          0,
+          4
+        ],
+        "east": [
+          12,
+          4
+        ],
+        "court-entry": [
+          6,
+          5.2
+        ]
+      }
+    }
+  ],
+  "tree_courts": [
+    {
+      "id": "seats-and-root",
+      "surface_ids": [
+        "deck"
+      ],
+      "rim_ids": [
+        "root"
+      ],
+      "min_shared_edge": 1.6,
+      "use_areas": [
+        {
+          "id": "west-seat",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  4.15,
+                  3.25
+                ],
+                [
+                  4.65,
+                  3.25
+                ],
+                [
+                  4.65,
+                  4.75
+                ],
+                [
+                  4.15,
+                  4.75
+                ],
+                [
+                  4.15,
+                  3.25
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "west-feet",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  3.35,
+                  3.25
+                ],
+                [
+                  4.15,
+                  3.25
+                ],
+                [
+                  4.15,
+                  4.75
+                ],
+                [
+                  3.35,
+                  4.75
+                ],
+                [
+                  3.35,
+                  3.25
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "east-seat",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  7.35,
+                  3.25
+                ],
+                [
+                  7.85,
+                  3.25
+                ],
+                [
+                  7.85,
+                  4.75
+                ],
+                [
+                  7.35,
+                  4.75
+                ],
+                [
+                  7.35,
+                  3.25
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "id": "east-feet",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  7.85,
+                  3.25
+                ],
+                [
+                  8.65,
+                  3.25
+                ],
+                [
+                  8.65,
+                  4.75
+                ],
+                [
+                  7.85,
+                  4.75
+                ],
+                [
+                  7.85,
+                  3.25
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

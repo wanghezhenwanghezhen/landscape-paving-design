@@ -1,0 +1,46 @@
+{
+  "units": "design_m",
+  "outline": [
+    [
+      0,
+      0
+    ],
+    [
+      3.6,
+      0
+    ],
+    [
+      3.6,
+      1.2
+    ],
+    [
+      0,
+      1.2
+    ]
+  ],
+  "port": [
+    [
+      0,
+      0
+    ],
+    [
+      3.6,
+      0
+    ]
+  ],
+  "module_mm": [
+    600,
+    300
+  ],
+  "joint_mm": [
+    4,
+    4
+  ],
+  "phase_mm": [
+    0,
+    0
+  ],
+  "row_shift_mm": 300,
+  "boundary_setback_mm": 2,
+  "review_below_mm": 120
+}

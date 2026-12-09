@@ -1,0 +1,48 @@
+{
+  "version": "paving-material-review/3.0.0",
+  "input_schema": "paving-material-review-input/1",
+  "commands": {
+    "verify": "python scripts/paving_material_review.py verify-contract",
+    "measure": "python scripts/paving_material_review.py measure <scene-record.json> --require-three-views",
+    "example": "python examples/paving_material_demo.py",
+    "net_edges": "python scripts/check_tile_seams.py <seam-edges.json>"
+  },
+  "inputs": {
+    "record": "UTF-8 JSON, sRGB frame pair per camera",
+    "scope": [
+      "neighbors",
+      "pedestrian",
+      "map"
+    ],
+    "optional_detail": "detail",
+    "per_pair": [
+      "relative frame paths and SHA-256",
+      "geometry, camera, and render-controls readbacks",
+      "single changed material variable",
+      "named part/role and two pixel endpoints"
+    ],
+    "optional": [
+      "source-calibrated screen scale segment",
+      "reason for each missing view"
+    ]
+  },
+  "outputs": [
+    "version and contract SHA-256",
+    "input/capture hashes",
+    "linear luminance at center and flanks",
+    "signed dark contrast and half-depth apparent width in pixels",
+    "actual contexts and missing contexts",
+    "art approval left to reviewer"
+  ],
+  "scope": "Controlled render measurements; route connectivity, manufacturing width, slot coverage, and art approval need their own evidence.",
+  "hash_algorithm": "SHA-256 over exact file bytes; use the contract file SHA-256 externally as release ID.",
+  "files_sha256": {
+    "references/paving-material-review.md": "deb09e160058f369c39fd931b55c2d7f1bbf9b36a8afdd0fbe6c81142a68132f",
+    "scripts/paving_material_review.py": "c19c945e8abaa746c3cea9e95cad746317951614365fb5e733bb0199f0380c7f",
+    "examples/paving_material_demo.py": "f373fc412325f0718f70f0814ee8deaf20d6d6a6282267bc00dc600bb7e7232b",
+    "references/tile-seams.md": "2602b636a3205116ea2dc5ab17064317dc0518edc8c83cb85582143cd83f1791",
+    "references/visual-evidence.md": "527d51215b87424904e7685e8e5f851fa39bbc8b13df7c54ca6219f12c031525",
+    "scripts/check_tile_seams.py": "e76aa94655dc131fddde2ece5e04e6662cee6f85015632b026a1b0b569bb9a40",
+    "examples/tile-seams.json": "f5e0780be0031486ccde7bcc25c5442c77c95685db203fab17722b83a67ab66d"
+  }
+}

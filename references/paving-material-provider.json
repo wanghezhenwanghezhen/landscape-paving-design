@@ -1,0 +1,8 @@
+{
+  "version": "paving-material-review/3.0.0",
+  "contract_sha256": "6df371bf05e55259496b4a77edf394325e8c0bdf33136dad92d17eeca052699f",
+  "provider": "lowpoly-material-expression",
+  "contract": "references/paving-material-contract.json",
+  "public_contract_commit": "a3c4de6a68860e6a38a98f94e3225c0f0be87d12",
+  "public_contract_url": "https://github.com/wanghezhenwanghezhen/lowpoly-material-library/tree/a3c4de6a68860e6a38a98f94e3225c0f0be87d12/contracts/paving"
+}

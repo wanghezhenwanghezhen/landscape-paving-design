@@ -27,3 +27,8 @@ python scripts/ground_layers.py catalog materials/assets/hardscape/index.json HS
 ```
 
 第一条命令仅需 Python 和 Shapely。后面三条将公开材质仓放入本地 materials 目录，以固定版本校验索引和候选 ID。校验器分别输出水深、岸边覆盖、草簇越界与通路侵入。公开示例的输出适合核对平面尺寸，实际草簇投影、岸边遮挡、液面折射及选材观感仍由目标机位检查。
+
+
+### 草底的实边与剖切
+
+逐段核对草床、挡边与岸石的顶底标高，再按机位记录接线可见性。把正常实边、诊断切面和草模块的唯一实例集合交到同一份[草底构造与诊断剖切](grass-edge-section.md)记录。

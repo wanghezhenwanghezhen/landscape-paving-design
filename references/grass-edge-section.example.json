@@ -1,0 +1,50 @@
+{
+  "schema": "grass-edge-section/2.0.0",
+  "units": "m",
+  "up": "+Z",
+  "domains": [
+    {
+      "id": "garden-strip",
+      "sectionBasis": "candidate",
+      "measuredEnvelopeZ": [
+        0.1,
+        0.3
+      ],
+      "sectionZ": [
+        0.3,
+        0.28,
+        0.16,
+        0.1
+      ],
+      "rootMatM": 0.02,
+      "rootedTopsoilM": 0.12,
+      "sourceAreaM2": 1.2,
+      "naturalAreaM2": 1.2,
+      "diagnosticAreaM2": 1.08,
+      "edges": [
+        {
+          "id": "rim-north",
+          "kind": "retained",
+          "naturalLayerSide": false
+        },
+        {
+          "id": "rock-shore",
+          "kind": "shore",
+          "naturalLayerSide": false
+        },
+        {
+          "id": "short-open-end",
+          "kind": "exposed",
+          "naturalLayerSide": true
+        }
+      ],
+      "providersForLeafGeometry": 1,
+      "sourceMacroIds": [
+        "garden-strip/1"
+      ],
+      "macroIds": [
+        "garden-strip/1"
+      ]
+    }
+  ]
+}

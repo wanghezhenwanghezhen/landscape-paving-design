@@ -116,5 +116,11 @@
       "references/water-grass-hardscape.md": "bd551955b8229b181a621d674639c1720e676eefbff8440870ee222534e03c16"
     },
     "source_scope": "Water and grass exchange, ground-layer geometry and fixed hardscape catalogue. Prior release fingerprints above describe the earlier portable core."
+  },
+  "shore_edge_review": {
+    "scope": "Portable shoreline, paving joints and turf connectivity review",
+    "public_files": {
+      "references/shore-edge-review.md": "7213aada33471d31d9306276427c6a4acfbd1fb27472bebda58b6d6ce7051a7a"
+    }
   }
 }

@@ -42,3 +42,5 @@ python scripts/design_delivery.py examples/court.json --out build --through scen
 ## 水边草地与硬铺
 
 随包的阅览庭练习用同一套米制轮廓校验水深、岸线、两块草地、草簇投影与通行净面。同一入口还能核对固定版本的 175 项硬质铺地目录与所选材质编号。[运行米制练习](references/water-grass-hardscape.md)
+
+在水岸复测时，分别拾取步道、湿草和阴影；结合实体侧壁、草心连通和同机位实帧检查修复。[水岸、围砖与草缘复测](references/shore-edge-review.md)

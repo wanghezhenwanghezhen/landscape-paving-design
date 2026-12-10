@@ -22,3 +22,5 @@ python scripts/design_delivery.py paving-material measure scene-record.json --re
 4. 回写真实使用的输入哈希、槽位、目标尺度、控制项、差异和仍需判断的有限区域。技术验证和美术批准分别标注。
 
 在独立材质库可查 12 套按物理周期发布的 PBR、程序化试件及 R03 候选。缺该库时，随包的程序材质仍可完成路网、排砖、镜头和材质示意图；在交接表登记实际缺少的输入。[PBR 资源](https://github.com/wanghezhenwanghezhen/lowpoly-material-library/tree/5a5139685760243859a0bb0daa42a35130327f14/assets/paving)
+
+成套花砖、导向与提示盲道和嵌铺卵石的选择可从硬质铺地目录查取。固定版本共 175 项，包含 140 套新增 PBR 以及 35 项沿用资源。将材质 ID 关联至场地实例，并按原材数据复核米制周期、北向和通道。[硬质铺地目录和米制交接](water-grass-hardscape.md)

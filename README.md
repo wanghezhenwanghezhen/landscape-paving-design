@@ -38,3 +38,7 @@ python scripts/design_delivery.py examples/court.json --out build --through scen
 | 查公版与主技能关系、逐类许可 | [来源与署名](ATTRIBUTION.md) |
 
 代码使用 Apache-2.0，项目原创图像、文档和示例数据使用 CC BY 4.0。[Apache-2.0](LICENSE) · [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
+
+## 水边草地与硬铺
+
+随包的阅览庭练习用同一套米制轮廓校验水深、岸线、两块草地、草簇投影与通行净面。同一入口还能核对固定版本的 175 项硬质铺地目录与所选材质编号。[运行米制练习](references/water-grass-hardscape.md)

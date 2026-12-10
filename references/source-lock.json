@@ -99,5 +99,22 @@
     "bundled verified public material provider",
     "pave-patch net polygons read by the source clearance checker",
     "original independent public fixtures"
-  ]
+  ],
+  "ground_layers": {
+    "upstream": {
+      "landscape-layout-learning/references/water-grass-evidence.md": "3c846e095b651d264fc1848c491a2cd5ebeeb4c24b1825a92d4a9a5079caa399",
+      "landscape-layout-learning/SKILL.md": "4dd01a774dde346901b367183e8921d02126b5671075c8e2f54102cbd81bf0c3",
+      "multi-paradigm-modular-modeling/references/water-grass-hardscape.md": "dbae883ca7a9fc77450960a64e4fd97809f1868c188130bbf79f90045c840c46",
+      "multi-paradigm-modular-modeling/scripts/ground_layers.py": "f8de1200a84b0360dc47513322a0079b9d8cbc4e7c05438e402176e81681b7af",
+      "multi-paradigm-modular-modeling/references/hardscape-provider.json": "6756b95c8c87c17b73d9e7f814fb297615686f3f71639eabd00e1fe63b4e55c9",
+      "multi-paradigm-modular-modeling/SKILL.md": "af42608d5ef8ea464a0e8ead8b113ff5edf5be3b9c4e63d3a17f939a2f24f5b5"
+    },
+    "public_files": {
+      "scripts/ground_layers.py": "f8de1200a84b0360dc47513322a0079b9d8cbc4e7c05438e402176e81681b7af",
+      "references/hardscape-provider.json": "6756b95c8c87c17b73d9e7f814fb297615686f3f71639eabd00e1fe63b4e55c9",
+      "examples/reading-garden-layers.json": "182ca79fbb3f34a9a8aca9d02135ae3a2e53e748576fb4b57adfbc106ff09b8c",
+      "references/water-grass-hardscape.md": "bd551955b8229b181a621d674639c1720e676eefbff8440870ee222534e03c16"
+    },
+    "source_scope": "Water and grass exchange, ground-layer geometry and fixed hardscape catalogue. Prior release fingerprints above describe the earlier portable core."
+  }
 }

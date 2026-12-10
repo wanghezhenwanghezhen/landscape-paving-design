@@ -1,0 +1,26 @@
+{
+  "schema": "paving-library-provider/1.0",
+  "repository": "https://github.com/wanghezhenwanghezhen/lowpoly-material-library",
+  "commit": "188ad63af4386dfc8ae150fef930ee13ef229b23",
+  "path": "assets/hardscape/index.json",
+  "baseline_path": "assets/hardscape/baseline.json",
+  "sha256": {
+    "index.json": "75db2802a7339b10627557da9351dc41435519a0890529ad8300e3bcafe1c1da",
+    "baseline.json": "c533b69e9c0e31c0fb426dc3cf1f61b499e41dd2c3c186426300bb964d539dc8"
+  },
+  "groups": {
+    "花砖": 28,
+    "地砖": 32,
+    "盲道": 20,
+    "沙砾": 20,
+    "鹅卵石路": 24,
+    "石板与透水铺面": 16
+  },
+  "total": 175,
+  "baseline": {
+    "recipe": 20,
+    "pbr": 12,
+    "variant": 3
+  },
+  "license": "CC BY 4.0, lowpoly-material-library contributors"
+}
